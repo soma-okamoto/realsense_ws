@@ -1,0 +1,54 @@
+{
+  "configurations": [
+    {
+      "browse": {
+        "databaseFilename": "${default}",
+        "limitSymbolsToIncludedHeaders": false
+      },
+      "includePath": [
+        "/home/das-note-2/realsense_ws/devel/include/**",
+        "/home/das-note-2/youbot_gazebo_ws/devel/include/**",
+        "/home/das-note-2/ws_moveit/devel/include/**",
+        "/home/das-note-2/catkin_ws/devel/include/**",
+        "/opt/ros/noetic/include/**",
+        "/home/das-note-2/catkin_ws/src/ar_track_alvar/ar_track_alvar/include/**",
+        "/home/das-note-2/ws_moveit/src/moveit/moveit_planners/chomp/chomp_motion_planner/include/**",
+        "/home/das-note-2/catkin_ws/src/DynamixelSDK/ros/include/**",
+        "/home/das-note-2/catkin_ws/src/dynamixel-workbench/dynamixel_workbench_controllers/include/**",
+        "/home/das-note-2/catkin_ws/src/dynamixel-workbench/dynamixel_workbench_operators/include/**",
+        "/home/das-note-2/catkin_ws/src/dynamixel-workbench/dynamixel_workbench_single_manager/include/**",
+        "/home/das-note-2/catkin_ws/src/dynamixel-workbench/dynamixel_workbench_single_manager_gui/include/**",
+        "/home/das-note-2/catkin_ws/src/dynamixel-workbench/dynamixel_workbench_toolbox/include/**",
+        "/home/das-note-2/catkin_ws/src/esaki_slam/include/**",
+        "/home/das-note-2/ws_moveit/src/geometric_shapes/include/**",
+        "/home/das-note-2/youbot_gazebo_ws/src/motion_planning/include/**",
+        "/home/das-note-2/ws_moveit/src/moveit/moveit_planners/chomp/chomp_interface/include/**",
+        "/home/das-note-2/ws_moveit/src/moveit_resources/prbt_ikfast_manipulator_plugin/include/**",
+        "/home/das-note-2/ws_moveit/src/moveit/moveit_ros/benchmarks/include/**",
+        "/home/das-note-2/ws_moveit/src/moveit/moveit_plugins/moveit_ros_control_interface/include/**",
+        "/home/das-note-2/ws_moveit/src/moveit/moveit_ros/move_group/include/**",
+        "/home/das-note-2/ws_moveit/src/moveit/moveit_ros/occupancy_map_monitor/include/**",
+        "/home/das-note-2/ws_moveit/src/moveit/moveit_ros/robot_interaction/include/**",
+        "/home/das-note-2/ws_moveit/src/moveit/moveit_ros/moveit_servo/include/**",
+        "/home/das-note-2/ws_moveit/src/moveit/moveit_setup_assistant/include/**",
+        "/home/das-note-2/ws_moveit/src/moveit/moveit_plugins/moveit_simple_controller_manager/include/**",
+        "/home/das-note-2/ws_moveit/src/moveit_visual_tools/include/**",
+        "/home/das-note-2/ws_moveit/src/moveit/moveit_planners/pilz_industrial_motion_planner/include/**",
+        "/home/das-note-2/ws_moveit/src/moveit/moveit_planners/pilz_industrial_motion_planner_testutils/include/**",
+        "/home/das-note-2/realsense_ws/src/realsense-ros/realsense2_camera/include/**",
+        "/home/das-note-2/ws_moveit/src/rviz_visual_tools/include/**",
+        "/home/das-note-2/catkin_ws/src/slam_toolbox/slam_toolbox/include/**",
+        "/home/das-note-2/ws_moveit/src/srdfdom/include/**",
+        "/home/das-note-2/ws_moveit/src/universal_robot/ur_kinematics/include/**",
+        "/home/das-note-2/youbot_gazebo_ws/src/youbot_projected_gradient/include/**",
+        "/usr/include/**"
+      ],
+      "name": "ROS",
+      "intelliSenseMode": "gcc-x64",
+      "compilerPath": "/usr/bin/gcc",
+      "cStandard": "gnu11",
+      "cppStandard": "c++14"
+    }
+  ],
+  "version": 4
+}

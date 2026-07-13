@@ -1,0 +1,16 @@
+{
+    "python.autoComplete.extraPaths": [
+        "/home/das-note-2/realsense_ws/devel/lib/python3/dist-packages",
+        "/home/das-note-2/catkin_ws/devel/lib/python3/dist-packages",
+        "/home/das-note-2/youbot_gazebo_ws/devel/lib/python3/dist-packages",
+        "/home/das-note-2/ws_moveit/devel/lib/python3/dist-packages",
+        "/opt/ros/noetic/lib/python3/dist-packages"
+    ],
+    "python.analysis.extraPaths": [
+        "/home/das-note-2/realsense_ws/devel/lib/python3/dist-packages",
+        "/home/das-note-2/catkin_ws/devel/lib/python3/dist-packages",
+        "/home/das-note-2/youbot_gazebo_ws/devel/lib/python3/dist-packages",
+        "/home/das-note-2/ws_moveit/devel/lib/python3/dist-packages",
+        "/opt/ros/noetic/lib/python3/dist-packages"
+    ]
+}
